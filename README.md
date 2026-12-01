@@ -1,8 +1,52 @@
-# React + Vite
+# 🍌 Bananaade React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to **Bananaade**—a small React simulation where bananas become a refreshing (and imaginary) beverage! 🥤✨
 
-Currently, two official plugins are available:
+## 🌟 What It Does
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The app lets you manage a Bananaade stand by:
+
+- 📦 Tracking bananas, water, sugar, and empty glasses
+- 🥤 Making batches of Bananaade
+- 💵 Selling Bananaade for `$2.00` per glass
+- 📊 Tracking available glasses and total income
+- 🚨 Highlighting ingredients when inventory is low
+
+## 🧪 The Recipe
+
+Each batch makes **8 glasses** of Bananaade and uses:
+
+- 🍌 6 bananas
+- 💧 1 unit of water
+- 🍬 1 unit of sugar
+- 🥛 8 empty glasses
+
+If there are not enough ingredients, another batch cannot be made.
+
+## 🎮 Controls
+
+### Make Bananaade
+
+The **Make Bananaade** button creates a batch of 8 glasses and subtracts the required ingredients from inventory.
+
+### Sell Bananaade
+
+The **Sell Bananaade** button sells one glass for `$2.00`.
+
+If no prepared glasses remain, the app automatically makes another batch when enough ingredients are available.
+
+## 🛠️ Built With
+
+- ⚛️ React
+- ⚡ Vite
+- 🟨 JavaScript
+- 🎨 CSS
+- 🪝 React state hooks
+- 🧩 Functional components and props
+
+## 🚀 Run It Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/vannafay/bananaade-react.git
