@@ -35,6 +35,12 @@ The **Sell Bananaade** button sells one glass for `$2.00`.
 
 If no prepared glasses remain, the app automatically makes another batch when enough ingredients are available.
 
+## 🎓 Academic Project
+
+This project was created as a class exercise for **CS 3440** at Appalachian State University. The project requirements and initial design were provided as part of the course assignment, while the React implementation was completed for educational purposes.
+
+This repository is shared as part of my learning portfolio and demonstrates my work with React components, props, state, event handling, and conditional styling.
+
 ## 🛠️ Built With
 
 - ⚛️ React
