@@ -1,0 +1,15 @@
+function Admin(props) {
+  return (
+    <section>
+      <h2>Administration</h2>
+
+      <ul>
+        <li>Price per Glass: ${props.price.toFixed(2)}</li>
+        <li>Glasses of Bananaade: {props.fullGlasses}</li>
+        <li>Income: ${props.income.toFixed(2)}</li>
+      </ul>
+    </section>
+  )
+}
+
+export default Admin
